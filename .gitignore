@@ -1,0 +1,33 @@
+
+# Dependencies
+node_modules/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Hyperledger Fabric generated identities and certificates
+organizations/
+crypto-config/
+wallet/
+*.pem
+*.key
+*_sk
+
+# Fabric samples and generated network files
+fabric-samples/
+
+# Build output
+dist/
+build/
+coverage/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
