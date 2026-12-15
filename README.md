@@ -88,7 +88,7 @@ The project was developed and tested using Hyperledger Fabric 2.5.16 and Fabric 
 ### 1. Clone the repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone https://github.com/Neo-Ryujin-Core/industrial-equipment-procurement-system.git
 cd student-assignment
 ```
 
