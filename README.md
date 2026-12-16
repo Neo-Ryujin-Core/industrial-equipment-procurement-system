@@ -287,4 +287,4 @@ Developed using:
 
 ---
 
-**Note:** This project was developed as an academic implementation of a multi-organization blockchain-based procurement and payment workflow. The current backend uses predefined Fabric identities for demonstration purposes and should be extended with proper application authentication and authorization before production deployment.
+**Note:** This project was developed as an assignment implementation of a multi-organization blockchain-based procurement and payment workflow. The current backend uses predefined Fabric identities for demonstration purposes and should be extended with proper application authentication and authorization before production deployment.
